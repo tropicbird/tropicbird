@@ -15,6 +15,7 @@ ___
 ### Personal Projects
 | Title                   | Repository                                                                                                                                                                       | App                                                            |
 |-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
+|ShadowingGO English Shadowing with Your Favorite YouTube Videos!||[:link:](https://www.shadowinggo.com) Web App|
 |Dictation Practice App using YouTube videos||removed|
 | Flip2Time - Timer App for Study | |[:link:](https://apps.apple.com/app/flip2time/id6466785799) App Store<br>[:link:](https://play.google.com/store/apps/details?id=com.tropicbird.flip2time) Google Play|
 | Pokémon Text Recognition AI App | |removed|
