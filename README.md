@@ -15,6 +15,7 @@ ___
 ### Personal Projects
 | Title                   | Repository                                                                                                                                                                       | App                                                            |
 |-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
+|BranchBar|[:link:](https://github.com/tropicbird/branchbar)||
 |ShadowingGO||[:link:](https://www.shadowinggo.com) Web App|
 | Windpower Earth |  | [:link:](https://windpowerearth.com) Web App                 |
 | Flip2Time - Timer App for Study | |[:link:](https://apps.apple.com/app/flip2time/id6466785799) App Store<br>[:link:](https://play.google.com/store/apps/details?id=com.tropicbird.flip2time) Google Play|
