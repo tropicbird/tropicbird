@@ -16,9 +16,9 @@ ___
 | Title                   | Repository                                                                                                                                                                       | App                                                            |
 |-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
 |BranchBar|[:link:](https://github.com/tropicbird/branchbar)||
-|ShadowingGO||[:link:](https://www.shadowinggo.com) Web App|
+|Shadowing GO||[:link:](https://www.shadowinggo.com) Web/iOS/Android|
 | Windpower Earth |  | [:link:](https://windpowerearth.com) Web App                 |
-| Flip2Time - Timer App for Study | |[:link:](https://apps.apple.com/app/flip2time/id6466785799) App Store<br>[:link:](https://play.google.com/store/apps/details?id=com.tropicbird.flip2time) Google Play|
+| Flip2Time - Timer App for Study | |removed|
 | MSc Dissertation| [:link:](https://github.com/tropicbird/msc-dissertation-code)                                                                                                                    |  |
 |Dictation Practice App using YouTube videos||removed|
 | Pokémon Text Recognition AI App | |removed|
